@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "name": "Rafters",
+      "category": "Building Materials",
+      "default_price": 3200
+    },{
+      "name": "Polline",
+      "category": "Building Materials",
+      "default_price": 3200
+    },
+    {
+      "name": "Roofing Nails",
+      "category": "Building Materials",
+      "default_price": 4500
+    },
+    {
+      "name": "Zinc",
+      "category": "Building Materials",
+      "default_price": 7800
+    },
+    {
+      "name": "Zinc Nails",
+      "category": "Building Materials",
+      "default_price": 4500
+    },
+    {
+      "name": "Gasket",
+      "category": "Building Materials",
+      "default_price": 500
+    },
+    {
+      "name": "Feshal Board (Aluminium)",
+      "category": "Building Materials",
+      "default_price": 6000
+    },{
+      "name": "Feshal Board",
+      "category": "Building Materials",
+      "default_price": 0
+    },
+    {
+      "name": "Aluminium Gutter",
+      "category": "Building Materials",
+      "default_price": 6000
+    },
+    {
+      "name": "Top Ridging",
+      "category": "Building Materials",
+      "default_price": 6000
+    },
+    {
+      "name": "Rebidding Pins",
+      "category": "Building Materials",
+      "default_price": 5000
+    },
+    {
+      "name": "Toturol Gum",
+      "category": "Building Materials",
+      "default_price": 7500
+    },
+    {
+      "name": "Tall List",
+      "category": "Building Materials",
+      "default_price": 3000
+    },
+    {
+      "name": "Ceiling Nails",
+      "category": "Building Materials",
+      "default_price": 1000
+    },
+    {
+      "name": "Funnel",
+      "category": "Building Materials",
+      "default_price": 1000
+    },
+    {
+      "name": "Valley Gutter",
+      "category": "Building Materials",
+      "default_price": 6000
+    },
+    {
+      "name": "Rod-Six",
+      "category": "Building Materials",
+      "default_price": 1800
+    },
+    {
+      "name": "Aluminium Gutter-40",
+      "category": "Building Materials",
+      "default_price": 3200
+    },
+    {
+      "name": "Labour",
+      "category": "Building Materials",
+      "default_price": 3200
+    },
+    {
+      "name": "Total",
+      "category": "Building Materials",
+      "default_price": 3
+    },
+    {
+      "name": "General Total",
+      "category": "Building Materials",
+      "default_price": 3200
+    }
+  ]
+}
